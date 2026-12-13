@@ -1,0 +1,25 @@
+tactic,tool,only_default,only_comprehensive,p_value
+Initial Access,checkov,0,0,1
+Initial Access,trivy,0,0,1
+Initial Access,kubelinter,0,333,1.143e-100
+Initial Access,kubescape,0,0,1
+Persistence,checkov,0,0,1
+Persistence,trivy,0,0,1
+Persistence,kubelinter,0,0,1
+Persistence,kubescape,0,0,1
+Privilege Escalation,checkov,0,0,1
+Privilege Escalation,trivy,0,0,1
+Privilege Escalation,kubelinter,0,19,3.815e-06
+Privilege Escalation,kubescape,0,0,1
+Lateral Movement,checkov,0,0,1
+Lateral Movement,trivy,0,0,1
+Lateral Movement,kubelinter,0,0,1
+Lateral Movement,kubescape,0,0,1
+Credential Access,checkov,0,0,1
+Credential Access,trivy,0,2,0.5
+Credential Access,kubelinter,0,9,0.003906
+Credential Access,kubescape,0,0,1
+Impact,checkov,0,0,1
+Impact,trivy,0,0,1
+Impact,kubelinter,0,0,1
+Impact,kubescape,0,0,1

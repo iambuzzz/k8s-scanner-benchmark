@@ -1,0 +1,15 @@
+# Installed tools (download again from the official releases; see README)
+tools/
+# Third-party manifests: re-download with src/build_corpus.py instead of redistributing
+data/manifests/
+# Raw scanner output is ~400 MB; archive it on Zenodo instead of committing it
+results/raw/
+results/run_log.txt
+__pycache__/
+.DS_Store
+# Third-party dataset (figshare 10.6084/m9.figshare.17425478, no licence stated): download it, do not redistribute
+data/rahman2023/
+data/corpus.csv
+# Optional human-rating sheets that were never filled
+results/audit/audit_rater_A.csv
+results/audit/audit_rater_B.csv

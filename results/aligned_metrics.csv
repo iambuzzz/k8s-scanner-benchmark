@@ -1,0 +1,111 @@
+category,tool,mode,has_rule,positives,alerts,TP,FP,FN,precision,precision_lo,precision_hi,recall,recall_lo,recall_hi
+Absent resource limit,checkov,default,yes,19,350,13,337,6,0.037,0.022,0.063,0.684,0.460,0.846
+Absent resource limit,checkov,comprehensive,yes,19,350,13,337,6,0.037,0.022,0.063,0.684,0.460,0.846
+Absent resource limit,trivy,default,yes,19,357,12,345,7,0.034,0.019,0.058,0.632,0.410,0.809
+Absent resource limit,trivy,comprehensive,yes,19,357,12,345,7,0.034,0.019,0.058,0.632,0.410,0.809
+Absent resource limit,kubelinter,default,yes,19,291,13,278,6,0.045,0.026,0.075,0.684,0.460,0.846
+Absent resource limit,kubelinter,comprehensive,yes,19,291,13,278,6,0.045,0.026,0.075,0.684,0.460,0.846
+Absent resource limit,kubescape,default,yes,19,249,12,237,7,0.048,0.028,0.082,0.632,0.410,0.809
+Absent resource limit,kubescape,comprehensive,yes,19,249,12,237,7,0.048,0.028,0.082,0.632,0.410,0.809
+Absent resource limit,any tool,comprehensive,yes,19,360,13,347,6,0.036,0.021,0.061,0.684,0.460,0.846
+Absent resource limit,≥2 tools,comprehensive,yes,19,353,13,340,6,0.037,0.022,0.062,0.684,0.460,0.846
+Absent securityContext,checkov,default,yes,14,449,10,439,4,0.022,0.012,0.041,0.714,0.454,0.883
+Absent securityContext,checkov,comprehensive,yes,14,449,10,439,4,0.022,0.012,0.041,0.714,0.454,0.883
+Absent securityContext,trivy,default,yes,14,425,10,415,4,0.024,0.013,0.043,0.714,0.454,0.883
+Absent securityContext,trivy,comprehensive,yes,14,425,10,415,4,0.024,0.013,0.043,0.714,0.454,0.883
+Absent securityContext,kubelinter,default,no,14,0,0,0,14,,,,0.000,0.000,0.215
+Absent securityContext,kubelinter,comprehensive,no,14,0,0,0,14,,,,0.000,0.000,0.215
+Absent securityContext,kubescape,default,yes,14,310,10,300,4,0.032,0.018,0.058,0.714,0.454,0.883
+Absent securityContext,kubescape,comprehensive,yes,14,310,10,300,4,0.032,0.018,0.058,0.714,0.454,0.883
+Absent securityContext,any tool,comprehensive,yes,14,458,10,448,4,0.022,0.012,0.040,0.714,0.454,0.883
+Absent securityContext,≥2 tools,comprehensive,yes,14,425,10,415,4,0.024,0.013,0.043,0.714,0.454,0.883
+Activation of hostNetwork,checkov,default,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostNetwork,checkov,comprehensive,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostNetwork,trivy,default,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostNetwork,trivy,comprehensive,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostNetwork,kubelinter,default,yes,5,2,2,0,3,1.000,0.342,1.000,0.400,0.118,0.769
+Activation of hostNetwork,kubelinter,comprehensive,yes,5,2,2,0,3,1.000,0.342,1.000,0.400,0.118,0.769
+Activation of hostNetwork,kubescape,default,yes,5,2,2,0,3,1.000,0.342,1.000,0.400,0.118,0.769
+Activation of hostNetwork,kubescape,comprehensive,yes,5,2,2,0,3,1.000,0.342,1.000,0.400,0.118,0.769
+Activation of hostNetwork,any tool,comprehensive,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostNetwork,≥2 tools,comprehensive,yes,5,4,4,0,1,1.000,0.510,1.000,0.800,0.376,0.964
+Activation of hostPID,checkov,default,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostPID,checkov,comprehensive,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostPID,trivy,default,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostPID,trivy,comprehensive,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostPID,kubelinter,default,yes,4,1,1,0,3,1.000,0.207,1.000,0.250,0.046,0.699
+Activation of hostPID,kubelinter,comprehensive,yes,4,1,1,0,3,1.000,0.207,1.000,0.250,0.046,0.699
+Activation of hostPID,kubescape,default,yes,4,1,1,0,3,1.000,0.207,1.000,0.250,0.046,0.699
+Activation of hostPID,kubescape,comprehensive,yes,4,1,1,0,3,1.000,0.207,1.000,0.250,0.046,0.699
+Activation of hostPID,any tool,comprehensive,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostPID,≥2 tools,comprehensive,yes,4,3,3,0,1,1.000,0.438,1.000,0.750,0.301,0.954
+Activation of hostIPC,checkov,default,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,checkov,comprehensive,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,trivy,default,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,trivy,comprehensive,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,kubelinter,default,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,kubelinter,comprehensive,yes,0,0,0,0,0,,,,,,
+Activation of hostIPC,kubescape,default,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Activation of hostIPC,kubescape,comprehensive,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Activation of hostIPC,any tool,comprehensive,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Activation of hostIPC,≥2 tools,comprehensive,yes,0,0,0,0,0,,,,,,
+Escalated privileges for child processes,checkov,default,yes,3,436,3,433,0,0.007,0.002,0.020,1.000,0.438,1.000
+Escalated privileges for child processes,checkov,comprehensive,yes,3,436,3,433,0,0.007,0.002,0.020,1.000,0.438,1.000
+Escalated privileges for child processes,trivy,default,yes,3,418,3,415,0,0.007,0.002,0.021,1.000,0.438,1.000
+Escalated privileges for child processes,trivy,comprehensive,yes,3,418,3,415,0,0.007,0.002,0.021,1.000,0.438,1.000
+Escalated privileges for child processes,kubelinter,default,yes,3,8,3,5,0,0.375,0.137,0.694,1.000,0.438,1.000
+Escalated privileges for child processes,kubelinter,comprehensive,yes,3,8,3,5,0,0.375,0.137,0.694,1.000,0.438,1.000
+Escalated privileges for child processes,kubescape,default,yes,3,306,3,303,0,0.010,0.003,0.028,1.000,0.438,1.000
+Escalated privileges for child processes,kubescape,comprehensive,yes,3,306,3,303,0,0.010,0.003,0.028,1.000,0.438,1.000
+Escalated privileges for child processes,any tool,comprehensive,yes,3,444,3,441,0,0.007,0.002,0.020,1.000,0.438,1.000
+Escalated privileges for child processes,≥2 tools,comprehensive,yes,3,414,3,411,0,0.007,0.002,0.021,1.000,0.438,1.000
+Privileged securityContext,checkov,default,yes,0,5,0,5,0,0.000,0.000,0.434,,,
+Privileged securityContext,checkov,comprehensive,yes,0,5,0,5,0,0.000,0.000,0.434,,,
+Privileged securityContext,trivy,default,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,trivy,comprehensive,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,kubelinter,default,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,kubelinter,comprehensive,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,kubescape,default,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,kubescape,comprehensive,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Privileged securityContext,any tool,comprehensive,yes,0,5,0,5,0,0.000,0.000,0.434,,,
+Privileged securityContext,≥2 tools,comprehensive,yes,0,4,0,4,0,0.000,0.000,0.490,,,
+Capability misuse,checkov,default,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Capability misuse,checkov,comprehensive,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Capability misuse,trivy,default,yes,0,0,0,0,0,,,,,,
+Capability misuse,trivy,comprehensive,yes,0,0,0,0,0,,,,,,
+Capability misuse,kubelinter,default,no,0,0,0,0,0,,,,,,
+Capability misuse,kubelinter,comprehensive,no,0,0,0,0,0,,,,,,
+Capability misuse,kubescape,default,yes,0,0,0,0,0,,,,,,
+Capability misuse,kubescape,comprehensive,yes,0,0,0,0,0,,,,,,
+Capability misuse,any tool,comprehensive,yes,0,1,0,1,0,0.000,0.000,0.793,,,
+Capability misuse,≥2 tools,comprehensive,yes,0,0,0,0,0,,,,,,
+Docker socket mounting,checkov,default,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Docker socket mounting,checkov,comprehensive,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Docker socket mounting,trivy,default,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Docker socket mounting,trivy,comprehensive,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Docker socket mounting,kubelinter,default,yes,1,0,0,0,1,,,,0.000,0.000,0.793
+Docker socket mounting,kubelinter,comprehensive,yes,1,0,0,0,1,,,,0.000,0.000,0.793
+Docker socket mounting,kubescape,default,yes,1,0,0,0,1,,,,0.000,0.000,0.793
+Docker socket mounting,kubescape,comprehensive,yes,1,0,0,0,1,,,,0.000,0.000,0.793
+Docker socket mounting,any tool,comprehensive,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Docker socket mounting,≥2 tools,comprehensive,yes,1,1,1,0,0,1.000,0.207,1.000,1.000,0.207,1.000
+Hard-coded secret,checkov,default,yes,37,83,19,64,18,0.229,0.152,0.330,0.514,0.359,0.666
+Hard-coded secret,checkov,comprehensive,yes,37,83,19,64,18,0.229,0.152,0.330,0.514,0.359,0.666
+Hard-coded secret,trivy,default,yes,37,19,1,18,36,0.053,0.009,0.246,0.027,0.005,0.138
+Hard-coded secret,trivy,comprehensive,yes,37,21,1,20,36,0.048,0.008,0.227,0.027,0.005,0.138
+Hard-coded secret,kubelinter,default,yes,37,6,0,6,37,0.000,0.000,0.390,0.000,0.000,0.094
+Hard-coded secret,kubelinter,comprehensive,yes,37,6,0,6,37,0.000,0.000,0.390,0.000,0.000,0.094
+Hard-coded secret,kubescape,default,yes,37,15,1,14,36,0.067,0.012,0.298,0.027,0.005,0.138
+Hard-coded secret,kubescape,comprehensive,yes,37,15,1,14,36,0.067,0.012,0.298,0.027,0.005,0.138
+Hard-coded secret,any tool,comprehensive,yes,37,113,19,94,18,0.168,0.110,0.248,0.514,0.359,0.666
+Hard-coded secret,≥2 tools,comprehensive,yes,37,11,1,10,36,0.091,0.016,0.377,0.027,0.005,0.138
+Insecure HTTP,checkov,default,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,checkov,comprehensive,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,trivy,default,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,trivy,comprehensive,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,kubelinter,default,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,kubelinter,comprehensive,no,122,0,0,0,122,,,,0.000,0.000,0.031
+Insecure HTTP,kubescape,default,yes,122,3,2,1,120,0.667,0.208,0.939,0.016,0.005,0.058
+Insecure HTTP,kubescape,comprehensive,yes,122,3,2,1,120,0.667,0.208,0.939,0.016,0.005,0.058
+Insecure HTTP,any tool,comprehensive,yes,122,3,2,1,120,0.667,0.208,0.939,0.016,0.005,0.058
+Insecure HTTP,≥1 tools,comprehensive,yes,122,3,2,1,120,0.667,0.208,0.939,0.016,0.005,0.058

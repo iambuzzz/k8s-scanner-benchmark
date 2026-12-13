@@ -1,0 +1,6 @@
+method,alerts_in,true_alarms_in,false_alarms_in,alerts_kept,true_kept,false_kept,true_alarm_recall,recall_lo,recall_hi,false_alarm_reduction,precision_after,seeds,reduction_mean,reduction_sd,recall_mean,recall_sd,PR_AUC_mean,ROC_AUC_mean,PR_AUC_chance
+baseline: keep all alerts,1337,57,1280,1337,57,1280,1.000,0.937,1.000,0.000,0.043,0,,,,,,,
+baseline: >= 2 tools agree,1337,57,1280,1199,37,1162,0.649,0.519,0.760,0.092,0.031,0,,,,,,,
+"prior only (tool + category, RF)",1337,57,1280,962,54,908,0.947,0.856,0.982,0.291,0.056,5,0.508,0.196,0.891,0.071,0.238,0.844,0.043
+logistic regression,1337,57,1280,1110,52,1058,0.912,0.811,0.962,0.173,0.047,5,0.389,0.166,0.814,0.135,0.381,0.798,0.043
+random forest,1337,57,1280,417,53,364,0.930,0.833,0.972,0.716,0.127,5,0.778,0.063,0.909,0.028,0.636,0.959,0.043

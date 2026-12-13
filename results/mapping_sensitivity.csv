@@ -1,0 +1,25 @@
+tactic,tool,alerts_tactic_mapping,only_unrelated_rules,unrelated_share
+Initial Access,checkov,618,618,1.000
+Initial Access,trivy,424,424,1.000
+Initial Access,kubelinter,333,333,1.000
+Initial Access,kubescape,9,9,1.000
+Persistence,checkov,437,436,0.998
+Persistence,trivy,340,339,0.997
+Persistence,kubelinter,3,3,1.000
+Persistence,kubescape,7,7,1.000
+Privilege Escalation,checkov,450,1,0.002
+Privilege Escalation,trivy,423,3,0.007
+Privilege Escalation,kubelinter,385,377,0.979
+Privilege Escalation,kubescape,321,11,0.034
+Lateral Movement,checkov,4,0,0.000
+Lateral Movement,trivy,8,4,0.500
+Lateral Movement,kubelinter,2,0,0.000
+Lateral Movement,kubescape,3,1,0.333
+Credential Access,checkov,521,441,0.846
+Credential Access,trivy,2,0,0.000
+Credential Access,kubelinter,15,9,0.600
+Credential Access,kubescape,15,0,0.000
+Impact,checkov,350,0,0.000
+Impact,trivy,357,0,0.000
+Impact,kubelinter,291,0,0.000
+Impact,kubescape,251,2,0.008

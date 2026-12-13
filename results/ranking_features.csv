@@ -1,0 +1,35 @@
+feature,logreg_coef_std,rf_importance
+n_lines,-0.462,0.260
+mean_rules_fired,-1.682,0.155
+n_docs,-0.523,0.073
+kind_Service,-2.517,0.064
+agree_frac,3.346,0.062
+cat=Escalated privileges for child processes,-0.221,0.062
+tool_rules_fired,1.751,0.059
+agree_n,-0.694,0.047
+n_workloads,0.488,0.032
+n_containers,0.294,0.029
+cat=Absent resource limit,-0.180,0.018
+cat=Absent securityContext,-0.816,0.017
+cat=Hard-coded secret,2.526,0.017
+kind_Secret,0.581,0.016
+kind_ConfigMap,-0.700,0.012
+kind_ClusterRole,0.970,0.012
+kind_ServiceAccount,-2.309,0.011
+cat=Activation of hostNetwork,1.377,0.007
+kind_Role,1.813,0.006
+tool=checkov,0.032,0.006
+tool=trivy,0.169,0.005
+kind_Namespace,0.710,0.005
+tool=kubescape,-0.388,0.005
+tool=kubelinter,0.254,0.004
+helm_path,-0.743,0.004
+helm_template,-0.906,0.003
+kind_Ingress,0.243,0.002
+cat=Privileged securityContext,-0.501,0.002
+cat=Activation of hostPID,1.147,0.002
+cat=Insecure HTTP,0.425,0.001
+yaml_error,-0.300,0.000
+cat=Activation of hostIPC,-0.015,0.000
+cat=Capability misuse,-0.039,0.000
+cat=Docker socket mounting,0.235,0.000

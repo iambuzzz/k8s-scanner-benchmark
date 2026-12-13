@@ -1,0 +1,15 @@
+group_by,group,items,real,false,unsure,real_share,real_lo,real_hi
+tool,checkov,26,17,9,0,0.654,0.462,0.806
+tool,all,95,60,34,1,0.632,0.531,0.722
+tool,trivy,24,14,10,0,0.583,0.388,0.755
+tool,kubescape,26,16,10,0,0.615,0.425,0.776
+tool,kubelinter,19,13,5,1,0.684,0.460,0.846
+category,Hard-coded secret,20,2,18,0,0.100,0.028,0.301
+category,all,95,60,34,1,0.632,0.531,0.722
+category,Absent securityContext,15,15,0,0,1.000,0.796,1.000
+category,Privileged securityContext,17,17,0,0,1.000,0.816,1.000
+category,Absent resource limit,20,19,0,1,0.950,0.764,0.991
+category,Escalated privileges for child processes,20,5,15,0,0.250,0.112,0.469
+category,Capability misuse,1,1,0,0,1.000,0.207,1.000
+category,Activation of hostIPC,1,0,1,0,0.000,0.000,0.793
+category,Insecure HTTP,1,1,0,0,1.000,0.207,1.000

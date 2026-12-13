@@ -1,0 +1,49 @@
+tactic,tool,mode,positives,TP,FP,FN,TN,precision,precision_lo,precision_hi,recall,recall_lo,recall_hi,F1
+Initial Access,checkov,default,122,66,552,56,577,0.107,0.085,0.134,0.541,0.453,0.627,0.178
+Initial Access,checkov,comprehensive,122,66,552,56,577,0.107,0.085,0.134,0.541,0.453,0.627,0.178
+Initial Access,trivy,default,122,72,352,50,777,0.170,0.137,0.208,0.590,0.501,0.673,0.264
+Initial Access,trivy,comprehensive,122,72,352,50,777,0.170,0.137,0.208,0.590,0.501,0.673,0.264
+Initial Access,kubelinter,default,122,0,0,122,1129,,,,0.000,0.000,0.031,
+Initial Access,kubelinter,comprehensive,122,46,287,76,842,0.138,0.105,0.179,0.377,0.296,0.466,0.202
+Initial Access,kubescape,default,122,1,8,121,1121,0.111,0.020,0.435,0.008,0.001,0.045,0.015
+Initial Access,kubescape,comprehensive,122,1,8,121,1121,0.111,0.020,0.435,0.008,0.001,0.045,0.015
+Persistence,checkov,default,1,1,436,0,814,0.002,0.000,0.013,1.000,0.207,1.000,0.005
+Persistence,checkov,comprehensive,1,1,436,0,814,0.002,0.000,0.013,1.000,0.207,1.000,0.005
+Persistence,trivy,default,1,1,339,0,911,0.003,0.001,0.016,1.000,0.207,1.000,0.006
+Persistence,trivy,comprehensive,1,1,339,0,911,0.003,0.001,0.016,1.000,0.207,1.000,0.006
+Persistence,kubelinter,default,1,0,3,1,1247,0.000,0.000,0.562,0.000,0.000,0.793,0.000
+Persistence,kubelinter,comprehensive,1,0,3,1,1247,0.000,0.000,0.562,0.000,0.000,0.793,0.000
+Persistence,kubescape,default,1,0,7,1,1243,0.000,0.000,0.354,0.000,0.000,0.793,0.000
+Persistence,kubescape,comprehensive,1,0,7,1,1243,0.000,0.000,0.354,0.000,0.000,0.793,0.000
+Privilege Escalation,checkov,default,17,13,437,4,797,0.029,0.017,0.049,0.765,0.527,0.904,0.056
+Privilege Escalation,checkov,comprehensive,17,13,437,4,797,0.029,0.017,0.049,0.765,0.527,0.904,0.056
+Privilege Escalation,trivy,default,17,13,410,4,824,0.031,0.018,0.052,0.765,0.527,0.904,0.059
+Privilege Escalation,trivy,comprehensive,17,13,410,4,824,0.031,0.018,0.052,0.765,0.527,0.904,0.059
+Privilege Escalation,kubelinter,default,17,13,353,4,881,0.036,0.021,0.060,0.765,0.527,0.904,0.068
+Privilege Escalation,kubelinter,comprehensive,17,13,372,4,862,0.034,0.020,0.057,0.765,0.527,0.904,0.065
+Privilege Escalation,kubescape,default,17,13,308,4,926,0.040,0.024,0.068,0.765,0.527,0.904,0.077
+Privilege Escalation,kubescape,comprehensive,17,13,308,4,926,0.040,0.024,0.068,0.765,0.527,0.904,0.077
+Lateral Movement,checkov,default,5,4,0,1,1246,1.000,0.510,1.000,0.800,0.376,0.964,0.889
+Lateral Movement,checkov,comprehensive,5,4,0,1,1246,1.000,0.510,1.000,0.800,0.376,0.964,0.889
+Lateral Movement,trivy,default,5,4,4,1,1242,0.500,0.215,0.785,0.800,0.376,0.964,0.615
+Lateral Movement,trivy,comprehensive,5,4,4,1,1242,0.500,0.215,0.785,0.800,0.376,0.964,0.615
+Lateral Movement,kubelinter,default,5,2,0,3,1246,1.000,0.342,1.000,0.400,0.118,0.769,0.571
+Lateral Movement,kubelinter,comprehensive,5,2,0,3,1246,1.000,0.342,1.000,0.400,0.118,0.769,0.571
+Lateral Movement,kubescape,default,5,2,1,3,1245,0.667,0.208,0.939,0.400,0.118,0.769,0.500
+Lateral Movement,kubescape,comprehensive,5,2,1,3,1245,0.667,0.208,0.939,0.400,0.118,0.769,0.500
+Credential Access,checkov,default,37,24,497,13,717,0.046,0.031,0.068,0.649,0.488,0.782,0.086
+Credential Access,checkov,comprehensive,37,24,497,13,717,0.046,0.031,0.068,0.649,0.488,0.782,0.086
+Credential Access,trivy,default,37,0,0,37,1214,,,,0.000,0.000,0.094,
+Credential Access,trivy,comprehensive,37,0,2,37,1212,0.000,0.000,0.658,0.000,0.000,0.094,0.000
+Credential Access,kubelinter,default,37,0,6,37,1208,0.000,0.000,0.390,0.000,0.000,0.094,0.000
+Credential Access,kubelinter,comprehensive,37,0,15,37,1199,0.000,0.000,0.204,0.000,0.000,0.094,0.000
+Credential Access,kubescape,default,37,1,14,36,1200,0.067,0.012,0.298,0.027,0.005,0.138,0.038
+Credential Access,kubescape,comprehensive,37,1,14,36,1200,0.067,0.012,0.298,0.027,0.005,0.138,0.038
+Impact,checkov,default,19,13,337,6,895,0.037,0.022,0.063,0.684,0.460,0.846,0.070
+Impact,checkov,comprehensive,19,13,337,6,895,0.037,0.022,0.063,0.684,0.460,0.846,0.070
+Impact,trivy,default,19,12,345,7,887,0.034,0.019,0.058,0.632,0.410,0.809,0.064
+Impact,trivy,comprehensive,19,12,345,7,887,0.034,0.019,0.058,0.632,0.410,0.809,0.064
+Impact,kubelinter,default,19,13,278,6,954,0.045,0.026,0.075,0.684,0.460,0.846,0.084
+Impact,kubelinter,comprehensive,19,13,278,6,954,0.045,0.026,0.075,0.684,0.460,0.846,0.084
+Impact,kubescape,default,19,12,239,7,993,0.048,0.028,0.082,0.632,0.410,0.809,0.089
+Impact,kubescape,comprehensive,19,12,239,7,993,0.048,0.028,0.082,0.632,0.410,0.809,0.089

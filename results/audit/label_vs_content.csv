@@ -1,0 +1,3 @@
+category,workload_files,file_lacks_it,of_which_labelled_positive,of_which_labelled_0,label_recall_vs_content,labelled_positive_but_file_has_it
+Absent resource limit,444,348,13,335,0.037,0
+Absent securityContext,444,420,10,410,0.024,0

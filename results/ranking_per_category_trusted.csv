@@ -1,0 +1,28 @@
+method,alerts_in,true_alarms_in,false_alarms_in,alerts_kept,true_kept,false_kept,true_alarm_recall,recall_lo,recall_hi,false_alarm_reduction,precision_after,category
+"prior only (tool + category, RF)",12,12,0,12,12,0,1.000,0.757,1.000,,1.000,Activation of hostNetwork
+"prior only (tool + category, RF)",8,8,0,8,8,0,1.000,0.676,1.000,,1.000,Activation of hostPID
+"prior only (tool + category, RF)",1,0,1,1,0,1,,,,0.000,0.000,Activation of hostIPC
+"prior only (tool + category, RF)",1168,12,1156,793,9,784,0.750,0.468,0.911,0.322,0.011,Escalated privileges for child processes
+"prior only (tool + category, RF)",17,0,17,17,0,17,,,,0.000,0.000,Privileged securityContext
+"prior only (tool + category, RF)",1,0,1,1,0,1,,,,0.000,0.000,Capability misuse
+"prior only (tool + category, RF)",2,2,0,2,2,0,1.000,0.342,1.000,,1.000,Docker socket mounting
+"prior only (tool + category, RF)",125,21,104,125,21,104,1.000,0.845,1.000,0.000,0.168,Hard-coded secret
+"prior only (tool + category, RF)",3,2,1,3,2,1,1.000,0.342,1.000,0.000,0.667,Insecure HTTP
+logistic regression,12,12,0,12,12,0,1.000,0.757,1.000,,1.000,Activation of hostNetwork
+logistic regression,8,8,0,8,8,0,1.000,0.676,1.000,,1.000,Activation of hostPID
+logistic regression,1,0,1,0,0,0,,,,1.000,,Activation of hostIPC
+logistic regression,1168,12,1156,951,8,943,0.667,0.391,0.862,0.184,0.008,Escalated privileges for child processes
+logistic regression,17,0,17,12,0,12,,,,0.294,0.000,Privileged securityContext
+logistic regression,1,0,1,0,0,0,,,,1.000,,Capability misuse
+logistic regression,2,2,0,2,2,0,1.000,0.342,1.000,,1.000,Docker socket mounting
+logistic regression,125,21,104,122,20,102,0.952,0.773,0.992,0.019,0.164,Hard-coded secret
+logistic regression,3,2,1,3,2,1,1.000,0.342,1.000,0.000,0.667,Insecure HTTP
+random forest,12,12,0,12,12,0,1.000,0.757,1.000,,1.000,Activation of hostNetwork
+random forest,8,8,0,8,8,0,1.000,0.676,1.000,,1.000,Activation of hostPID
+random forest,1,0,1,1,0,1,,,,0.000,0.000,Activation of hostIPC
+random forest,1168,12,1156,249,8,241,0.667,0.391,0.862,0.792,0.032,Escalated privileges for child processes
+random forest,17,0,17,17,0,17,,,,0.000,0.000,Privileged securityContext
+random forest,1,0,1,1,0,1,,,,0.000,0.000,Capability misuse
+random forest,2,2,0,2,2,0,1.000,0.342,1.000,,1.000,Docker socket mounting
+random forest,125,21,104,124,21,103,1.000,0.845,1.000,0.010,0.169,Hard-coded secret
+random forest,3,2,1,3,2,1,1.000,0.342,1.000,0.000,0.667,Insecure HTTP

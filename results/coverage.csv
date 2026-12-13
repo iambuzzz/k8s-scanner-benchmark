@@ -1,0 +1,5 @@
+tool,files,evaluated,share
+checkov,1251,829,0.663
+trivy,1251,994,0.795
+kubelinter,1251,1067,0.853
+kubescape,1251,724,0.579

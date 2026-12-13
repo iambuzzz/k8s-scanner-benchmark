@@ -1,0 +1,17 @@
+method,alerts_in,true_alarms_in,false_alarms_in,alerts_kept,true_kept,false_kept,true_alarm_recall,recall_lo,recall_hi,false_alarm_reduction,precision_after,tool
+"prior only (tool + category, RF)",533,30,503,391,29,362,0.967,0.833,0.994,0.280,0.074,checkov
+"prior only (tool + category, RF)",451,12,439,242,11,231,0.917,0.646,0.985,0.474,0.045,trivy
+"prior only (tool + category, RF)",21,6,15,21,6,15,1.000,0.610,1.000,0.000,0.286,kubelinter
+"prior only (tool + category, RF)",332,9,323,308,8,300,0.889,0.565,0.980,0.071,0.026,kubescape
+logistic regression,533,30,503,452,28,424,0.933,0.787,0.982,0.157,0.062,checkov
+logistic regression,451,12,439,364,11,353,0.917,0.646,0.985,0.196,0.030,trivy
+logistic regression,21,6,15,15,5,10,0.833,0.436,0.970,0.333,0.333,kubelinter
+logistic regression,332,9,323,279,8,271,0.889,0.565,0.980,0.161,0.029,kubescape
+random forest,533,30,503,219,29,190,0.967,0.833,0.994,0.622,0.132,checkov
+random forest,451,12,439,124,11,113,0.917,0.646,0.985,0.743,0.089,trivy
+random forest,21,6,15,15,5,10,0.833,0.436,0.970,0.333,0.333,kubelinter
+random forest,332,9,323,59,8,51,0.889,0.565,0.980,0.842,0.136,kubescape
+baseline: keep all alerts,533,30,503,533,30,503,1.000,0.886,1.000,0.000,0.056,checkov
+baseline: keep all alerts,451,12,439,451,12,439,1.000,0.757,1.000,0.000,0.027,trivy
+baseline: keep all alerts,21,6,15,21,6,15,1.000,0.610,1.000,0.000,0.286,kubelinter
+baseline: keep all alerts,332,9,323,332,9,323,1.000,0.701,1.000,0.000,0.027,kubescape

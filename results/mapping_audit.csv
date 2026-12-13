@@ -1,0 +1,74 @@
+tool,tactic,rule,title_reported_by_tool,fired_default,fired_comprehensive
+checkov,Initial Access,CKV_K8S_21,The default namespace should not be used,611,611
+checkov,Initial Access,CKV_K8S_49,Minimize wildcard use in Roles and ClusterRoles,9,9
+checkov,Initial Access,CKV_K8S_116,(never fired),0,0
+checkov,Initial Access,CKV_K8S_155,Minimize ClusterRoles that grant control over validating or mutating admission webhook configurations,2,2
+checkov,Persistence,CKV_K8S_39,Do not use the CAP_SYS_ADMIN linux capability,1,1
+checkov,Persistence,CKV_K8S_43,Image should use digest,437,437
+checkov,Privilege Escalation,CKV_K8S_16,Container should not be privileged,5,5
+checkov,Privilege Escalation,CKV_K8S_20,Containers should not run with allowPrivilegeEscalation,436,436
+checkov,Privilege Escalation,CKV_K8S_23,Minimize the admission of root containers,429,429
+checkov,Privilege Escalation,CKV_K8S_28,Minimize the admission of containers with the NET_RAW capability,437,437
+checkov,Privilege Escalation,CKV_K8S_37,Minimize the admission of containers with capabilities assigned,437,437
+checkov,Privilege Escalation,CKV_K8S_38,Ensure that Service Account Tokens are only mounted where necessary,450,450
+checkov,Privilege Escalation,CKV_K8S_40,Containers should run as a high UID to avoid host conflict,448,448
+checkov,Lateral Movement,CKV_K8S_17,Containers should not share the host process ID namespace,3,3
+checkov,Lateral Movement,CKV_K8S_18,(never fired),0,0
+checkov,Lateral Movement,CKV_K8S_19,Containers should not share the host network namespace,4,4
+checkov,Credential Access,CKV_K8S_35,Prefer using secrets as files over secrets as environment variables,83,83
+checkov,Credential Access,CKV_SECRET_6,Base64 High Entropy String,79,79
+checkov,Credential Access,CKV_K8S_38,Ensure that Service Account Tokens are only mounted where necessary,450,450
+checkov,Impact,CKV_K8S_10,CPU requests should be set,313,313
+checkov,Impact,CKV_K8S_11,CPU limits should be set,347,347
+checkov,Impact,CKV_K8S_12,Memory requests should be set,318,318
+checkov,Impact,CKV_K8S_13,Memory limits should be set,349,349
+trivy,Initial Access,KSV021,Runs with GID <= 10000,420,420
+trivy,Initial Access,KSV049,Manage configmaps,9,9
+trivy,Initial Access,KSV041,Manage secrets,15,15
+trivy,Persistence,KSV015,CPU requests not specified,340,340
+trivy,Persistence,KSV043,(never fired),0,0
+trivy,Privilege Escalation,KSV001,Can elevate its own privileges,418,418
+trivy,Privilege Escalation,KSV016,Memory requests not specified,345,345
+trivy,Privilege Escalation,KSV020,Runs with UID <= 10000,419,419
+trivy,Privilege Escalation,KSV037,User resources should not be placed in kube-system namespace,4,4
+trivy,Lateral Movement,KSV008,(never fired),0,0
+trivy,Lateral Movement,KSV009,Access to host network,4,4
+trivy,Lateral Movement,KSV017,Privileged,4,4
+trivy,Credential Access,KSV036,(never fired),0,0
+trivy,Credential Access,KSV038,(never fired),0,0
+trivy,Credential Access,SECRET,secret scanner: stripe-publishable-token,0,2
+trivy,Impact,KSV011,CPU not limited,353,353
+trivy,Impact,KSV018,Memory not limited,356,356
+kubelinter,Initial Access,cluster-admin-role-binding,"cluster-admin role is bound to [{""kind"":""ServiceAccount"",""name"":""admin-user"",""na",0,5
+kubelinter,Initial Access,default-service-account,"found matching serviceAccount ("""")",0,328
+kubelinter,Persistence,sensitive-host-mounts,"host system directory ""/etc"" is mounted on container ""unrootsquash""",3,3
+kubelinter,Privilege Escalation,privilege-escalation-container,"container ""cloudify-manager"" has SYS_ADMIN capability hence allows privilege esc",8,8
+kubelinter,Privilege Escalation,privileged-container,"container ""unrootsquash"" is privileged",4,4
+kubelinter,Privilege Escalation,run-as-non-root,"container ""grafana-import-dashboards"" is not set to runAsNonRoot",365,365
+kubelinter,Privilege Escalation,privileged-ports,"port 999 is mapped in container ""cloudify-manager"".",0,52
+kubelinter,Privilege Escalation,non-isolated-pod,pods created by this object are non-isolated,0,385
+kubelinter,Lateral Movement,host-ipc,(never fired),0,0
+kubelinter,Lateral Movement,host-network,resource shares host's network namespace (via hostNetwork=true).,2,2
+kubelinter,Lateral Movement,host-pid,object shares the host's process namespace (via hostPID=true).,1,1
+kubelinter,Credential Access,env-var-secret,"environment variable SPRING_CLOUD_KUBERNETES_SECRETS_NAME in container ""scdf-ser",6,6
+kubelinter,Credential Access,access-to-secrets,"binding to ""kubedb-operator"" clusterrole that has [create delete get patch] acce",0,9
+kubelinter,Impact,unset-cpu-requirements,"container ""grafana-import-dashboards"" has cpu request 0",271,271
+kubelinter,Impact,unset-memory-requirements,"container ""grafana-import-dashboards"" has memory limit 0",289,289
+kubescape,Initial Access,C-0074,(never fired),0,0
+kubescape,Initial Access,C-0015,List Kubernetes secrets,9,9
+kubescape,Initial Access,C-0143,(never fired),0,0
+kubescape,Initial Access,C-0144,(never fired),0,0
+kubescape,Persistence,C-0048,HostPath mount,7,7
+kubescape,Persistence,C-0046,(never fired),0,0
+kubescape,Privilege Escalation,C-0057,Privileged container,4,4
+kubescape,Privilege Escalation,C-0016,Allow privilege escalation,306,306
+kubescape,Privilege Escalation,C-0034,Automatic mapping of service account,321,321
+kubescape,Lateral Movement,C-0041,HostNetwork access,2,2
+kubescape,Lateral Movement,C-0038,Host PID/IPC privileges,1,1
+kubescape,Lateral Movement,C-0044,Container hostPort,2,2
+kubescape,Credential Access,C-0012,Applications credentials in configuration files,15,15
+kubescape,Credential Access,C-0036,(never fired),0,0
+kubescape,Impact,C-0268,Ensure CPU requests are set,232,232
+kubescape,Impact,C-0269,Ensure memory requests are set,235,235
+kubescape,Impact,C-0270,Ensure CPU limits are set,247,247
+kubescape,Impact,C-0271,Ensure memory limits are set,248,248

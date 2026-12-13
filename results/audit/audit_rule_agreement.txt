@@ -1,0 +1,3 @@
+AI rating vs deterministic YAML rule on 74 of 95 items (secrets and insecure HTTP excluded: not decidable by a rule)
+raw agreement 98.6%, Cohen's kappa 0.96
+disagreements: 30 (Absent resource limit: AI unsure, rule real)

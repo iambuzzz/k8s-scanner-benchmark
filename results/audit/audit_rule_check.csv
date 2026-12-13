@@ -1,0 +1,75 @@
+item,manifest_id,tool,category,ai_rating,rule_verdict,agree
+2,0400,trivy,Absent securityContext,real,real,1
+3,0164,trivy,Privileged securityContext,real,real,1
+4,0441,kubescape,Absent securityContext,real,real,1
+6,0164,kubelinter,Privileged securityContext,real,real,1
+7,0272,checkov,Absent securityContext,real,real,1
+8,0263,checkov,Absent resource limit,real,real,1
+10,0655,trivy,Absent resource limit,real,real,1
+12,1143,checkov,Escalated privileges for child processes,false,false,1
+13,0160,kubelinter,Privileged securityContext,real,real,1
+14,0733,kubescape,Absent securityContext,real,real,1
+15,0033,checkov,Absent resource limit,real,real,1
+17,0433,kubescape,Absent resource limit,real,real,1
+18,0154,checkov,Privileged securityContext,real,real,1
+19,0160,kubelinter,Escalated privileges for child processes,real,real,1
+20,0161,kubelinter,Privileged securityContext,real,real,1
+21,0161,checkov,Privileged securityContext,real,real,1
+24,1266,checkov,Absent resource limit,real,real,1
+27,0687,trivy,Absent securityContext,real,real,1
+28,0900,kubescape,Escalated privileges for child processes,false,false,1
+30,0721,kubelinter,Absent resource limit,unsure,real,0
+31,0875,checkov,Escalated privileges for child processes,false,false,1
+32,0161,kubescape,Privileged securityContext,real,real,1
+34,0148,checkov,Capability misuse,real,real,1
+35,0597,kubescape,Activation of hostIPC,false,false,1
+36,1227,trivy,Absent resource limit,real,real,1
+37,0646,checkov,Absent resource limit,real,real,1
+38,0439,checkov,Absent securityContext,real,real,1
+39,0107,kubescape,Escalated privileges for child processes,false,false,1
+40,0154,kubelinter,Escalated privileges for child processes,real,real,1
+41,0433,kubescape,Absent securityContext,real,real,1
+42,0922,checkov,Escalated privileges for child processes,false,false,1
+43,0160,checkov,Privileged securityContext,real,real,1
+44,0433,trivy,Escalated privileges for child processes,false,false,1
+45,0160,trivy,Privileged securityContext,real,real,1
+48,0154,kubescape,Privileged securityContext,real,real,1
+49,0924,kubescape,Absent securityContext,real,real,1
+51,0164,kubelinter,Escalated privileges for child processes,real,real,1
+53,0726,checkov,Escalated privileges for child processes,false,false,1
+56,1238,trivy,Escalated privileges for child processes,false,false,1
+57,0164,kubescape,Privileged securityContext,real,real,1
+59,0430,kubescape,Escalated privileges for child processes,false,false,1
+60,0164,checkov,Privileged securityContext,real,real,1
+61,1143,trivy,Absent securityContext,real,real,1
+62,1118,trivy,Absent resource limit,real,real,1
+63,0101,checkov,Escalated privileges for child processes,false,false,1
+64,0091,trivy,Absent securityContext,real,real,1
+65,0095,kubelinter,Absent resource limit,real,real,1
+66,0131,checkov,Absent securityContext,real,real,1
+67,1211,trivy,Absent resource limit,real,real,1
+68,0888,kubescape,Absent securityContext,real,real,1
+70,0590,checkov,Absent resource limit,real,real,1
+71,1084,kubelinter,Absent resource limit,real,real,1
+72,1134,checkov,Absent securityContext,real,real,1
+73,0154,kubelinter,Privileged securityContext,real,real,1
+74,0690,kubelinter,Absent resource limit,real,real,1
+75,0098,trivy,Absent resource limit,real,real,1
+77,0630,kubescape,Absent resource limit,real,real,1
+78,0776,kubescape,Escalated privileges for child processes,false,false,1
+79,0154,trivy,Privileged securityContext,real,real,1
+80,0148,kubelinter,Escalated privileges for child processes,real,real,1
+81,0160,kubescape,Privileged securityContext,real,real,1
+82,0076,checkov,Privileged securityContext,real,real,1
+83,0161,trivy,Privileged securityContext,real,real,1
+84,0940,trivy,Absent securityContext,real,real,1
+85,1030,checkov,Absent securityContext,real,real,1
+86,1087,trivy,Escalated privileges for child processes,false,false,1
+87,0161,kubelinter,Escalated privileges for child processes,real,real,1
+88,0583,trivy,Escalated privileges for child processes,false,false,1
+89,1230,kubelinter,Absent resource limit,real,real,1
+90,1107,kubescape,Absent resource limit,real,real,1
+91,0694,kubescape,Absent resource limit,real,real,1
+93,0761,kubescape,Absent resource limit,real,real,1
+94,0050,trivy,Escalated privileges for child processes,false,false,1
+95,0880,kubescape,Escalated privileges for child processes,false,false,1
